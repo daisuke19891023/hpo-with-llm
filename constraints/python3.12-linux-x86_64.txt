@@ -269,7 +269,7 @@ pathspec==0.12.1
     #   mkdocs
 pbs-installer==2025.7.12
     # via pdm
-pdm==2.25.4
+pdm==2.25.9
     # via testproject (pyproject.toml)
 pexpect==4.9.0
     # via hatch
