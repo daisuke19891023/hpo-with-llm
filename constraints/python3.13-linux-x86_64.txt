@@ -237,7 +237,7 @@ pathspec==0.12.1
     #   mkdocs
 pbs-installer==2025.9.2
     # via pdm
-pdm==2.25.9
+pdm==2.26.0
     # via clean-interfaces (pyproject.toml)
 pexpect==4.9.0
     # via
